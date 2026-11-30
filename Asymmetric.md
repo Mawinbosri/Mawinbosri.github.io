@@ -1,23 +1,20 @@
-##Mawin Boonsri
-<h1 style="color: #1677FF;">Asymmetric</h1>
+<h1 style="color: #1677FF;">Mawin Boonsri</h1>
 <h2 style="color: #1677FF;">1. Keyword</h2>
-1. Keyword
-
 - Asymmetric
 
-2. Definition
+<h2 style="color: #1677FF;">2. Definition</h2>
 
 - CISSP Glossary (ISC2): Asymmetric cryptography คือการเข้ารหัสที่ใช้กุญแจ 2 ชุดที่มีความสัมพันธ์กัน ได้แก่ Public Key (กุญแจสาธารณะ) และ Private Key (กุญแจส่วนตัว) โดยกุญแจทั้งสองมีหน้าที่แตกต่างกันในการเข้ารหัสและถอดรหัสข้อมูล รวมถึงใช้ในการสร้างและตรวจสอบ Digital Signatures
 
 - NIST: Asymmetric cryptography หรือ Public-key cryptography เป็นระบบการเข้ารหัสที่ใช้กุญแจคู่หนึ่ง ซึ่งประกอบด้วย Public Key และ Private Key โดยสามารถใช้เพื่อรักษาความลับของข้อมูล การยืนยันตัวตน และการตรวจสอบความถูกต้องของข้อมูล
 
-3. คำแปลด้วย GenAI
+<h2 style="color: #1677FF;">3. คำแปลด้วย GenAI</h2>
 
 - Claude (Anthropic): Asymmetric หมายถึง การเข้ารหัสแบบกุญแจไม่สมมาตร เป็นวิธีการเข้ารหัสที่ใช้กุญแจ 2 ชนิด ได้แก่ Public Key ซึ่งสามารถเปิดเผยให้ผู้อื่นได้ และ Private Key ซึ่งต้องเก็บเป็นความลับ โดยกุญแจทั้งสองทำงานร่วมกันเพื่อเข้ารหัสและถอดรหัสข้อมูล หรือใช้สำหรับตรวจสอบลายเซ็นดิจิทัล
 
 - ChatGPT (OpenAI): Asymmetric คือระบบการเข้ารหัสที่ใช้กุญแจ 2 ชุดที่แตกต่างกัน แต่มีความสัมพันธ์กัน ได้แก่ กุญแจสาธารณะ (Public Key) และกุญแจส่วนตัว (Private Key) ซึ่งช่วยให้สามารถส่งข้อมูลอย่างปลอดภัย และยืนยันได้ว่าข้อมูลมาจากผู้ส่งที่ถูกต้อง
 
-4. ตัวอย่างในโลกความเป็นจริง
+<h2 style="color: #1677FF;">4. ตัวอย่างในโลกความเป็นจริง</h2>
 
 การเข้าเว็บไซต์ผ่าน HTTPS
 
@@ -27,7 +24,7 @@
 
 วิธีนี้ช่วยป้องกันบุคคลอื่นดักฟังหรืออ่านข้อมูลสำคัญ เช่น รหัสผ่านและข้อมูลการทำธุรกรรมทางการเงิน
 
-แหล่งอ้างอิง
+<h2 style="color: #1677FF;">แหล่งอ้างอิง</h2>
 - ISC2 CISSP Student Glossary – Asymmetric
 - NIST – Asymmetric Cryptography
 - NIST – Public and Private Key
