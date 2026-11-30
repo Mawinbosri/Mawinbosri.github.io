@@ -1,3 +1,7 @@
+---
+permalink: /Asymmetric
+---
+
 <h1 style="color: #1677FF;">Mawin Boonsri</h1>
 <h2 style="color: #1677FF;">1. Keyword</h2>
 - Asymmetric
