@@ -1,6 +1,6 @@
 # Security Controls in Daily Life
 - Github page ของ Mawin Boonsri 6730200308
-- 
+  
 ## สมาชิกกลุ่ม (Group Members) & สามารถกดที่ชื่อและจะ link ไปหา github page ของแต่ละคนเลยครับ
 1. [นายสุพศิน ตำพะแย 6730200359](https://k400000.github.io/smoke-detector-and-automated-data-backup-restore)
 2. [นายกิตติชัย กุลจารุหิรัณย์ 6730200421](https://kittikul00.github.io/smoke-detector-and-automated-data-backup-restore)
