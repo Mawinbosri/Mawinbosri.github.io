@@ -5,7 +5,7 @@
 1. [นายสุพศิน ตำพะแย 6730200359](https://k400000.github.io/smoke-detector-and-automated-data-backup-restore)
 2. [นายกิตติชัย กุลจารุหิรัณย์ 6730200421](https://kittikul00.github.io/smoke-detector-and-automated-data-backup-restore)
 3. [นายปิยกร คชานนท์ 6730200227](https://Shiseko.github.io/smoke-detector-and-automated-data-backup-restore)
-4. [นายมาวิน บุญศรี 6730200308](https://Mawinbosri.github.io/smoke-detector-and-automated-data-backup-restore)
+4. [นายมาวิน บุญศรี 6730200308](https://Mawinbosri.github.io/Security_1)
 
 ## 1. Smoke Detector (เครื่องตรวจจับควันไฟ)
 
